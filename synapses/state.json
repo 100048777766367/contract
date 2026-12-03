@@ -1,6 +1,6 @@
 {
-    "generation_epoch": 139,
-    "last_t": 1796218985,
-    "quantum_cid": "73da256145aafd2c135c6ae58c188ad6830b56e89b59944c8b43af6c823784e10ace5bd3a0de4fd81605f1667ffde7a14a4537787952fd44007e2c5c807b42a6",
+    "generation_epoch": 140,
+    "last_t": 1796320677,
+    "quantum_cid": "2053bfc980d68d0a4268f2f9fe438a96970409770d7dcde2cfa693126f404328e2df8bb7c1844e2bffc501c2a820bde3f778fb8373d2acfbf22b7b7542323eda",
     "status": "contract_pure"
 }
