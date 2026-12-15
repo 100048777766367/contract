@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.contract.v1",
     "identity": "100048777766367/contract",
-    "epoch": 159,
-    "timestamp": 1797228831,
+    "epoch": 160,
+    "timestamp": 1797309954,
     "decision": 0.5,
-    "quantum_cid": "d18d27c773fee67b1af9a8d32e68087a484c13a3675f5e77ed39368413fb7113f0839cd3d7455a1f4717ae80714d19ce21e7217fb833d32c54a3435ce91cfd1e",
+    "quantum_cid": "ed5213ebe18645c9e6f37799cb19c5e8d68bd9f3fa4547ba808a0fd557ef1f5ce17d3e8ca43bb7272b1db1c9309f84f659135d4439c4aa240a52a7b34c2ad898",
     "status": "in_strict_compliance_with_contract_q"
 }
